@@ -1,5 +1,3 @@
-# Environment Settings
-
 0. **This app is developed with Android Studio ver.2024.3.1 Meerkat**
 
 1. **Create Firebase Project**
