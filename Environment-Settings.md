@@ -5,6 +5,7 @@
 
 2. **AndroidManifast.xml**, add the code below:
 _uses-permission android:name="android.permission.INTERNET"_
+
 _uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32"_
 
 * The first code is that you must have it in order to use Firebase and Chat GPT.
