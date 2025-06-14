@@ -11,7 +11,10 @@
 The first code is that you must have it in order to use Firebase and Chat GPT.
 The second code is needed to use PDFBox and you must place glyphlist.txt on a specific path. (refer: linkhttps://github.com/apache/pdfbox)
 
-3. ** app → Gradle Scripts → build.gradle(Module:app)**, add libraries!
+3. _app → Gradle Scripts → build.gradle(Module:app)_, add libraries!
+
+***
+
 dependencies {
     // Firebase BOM
     implementation(platform(libs.firebase.bom))
@@ -29,3 +32,5 @@ dependencies {
     // PDFBOX
     implementation(libs.pdfbox.android)
 }
+
+***
