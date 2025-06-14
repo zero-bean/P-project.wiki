@@ -13,8 +13,7 @@ The second code is needed to use PDFBox and you must place glyphlist.txt on a sp
 
 3. _app → Gradle Scripts → build.gradle(Module:app)_, add libraries!
 
-***
-
+{
 dependencies {
     // Firebase BOM
     implementation(platform(libs.firebase.bom))
@@ -32,5 +31,4 @@ dependencies {
     // PDFBOX
     implementation(libs.pdfbox.android)
 }
-
-***
+}
