@@ -4,12 +4,12 @@
 * Please refer this public documents: https://firebase.google.com/docs?hl=ko
 
 2. **AndroidManifast.xml**, add the code below:
-_uses-permission android:name="android.permission.INTERNET"_
 
-_uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32"_
+* _uses-permission android:name="android.permission.INTERNET"_
+* _uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32"_
 
-* The first code is that you must have it in order to use Firebase and Chat GPT.
-* The second code is needed to use PDFBox and you must place glyphlist.txt on a specific path. (refer: linkhttps://github.com/apache/pdfbox)
+The first code is that you must have it in order to use Firebase and Chat GPT.
+The second code is needed to use PDFBox and you must place glyphlist.txt on a specific path. (refer: linkhttps://github.com/apache/pdfbox)
 
 3. ** app → Gradle Scripts → build.gradle(Module:app)**, add libraries!
 dependencies {
@@ -29,4 +29,3 @@ dependencies {
     // PDFBOX
     implementation(libs.pdfbox.android)
 }
-
